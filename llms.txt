@@ -1,0 +1,40 @@
+# MultiBasy
+
+> A self-hosted panel that makes Supabase and PocketBase projects on your own server.
+
+MultiBasy is an independent project made by WebBoxes (https://webboxes.ai), MIT licensed.
+
+## Docs
+- [Overview](https://multibasy.github.io/docs/overview): A self-hosted panel that makes Supabase and PocketBase projects on your own server.
+- [Self-hosting](https://multibasy.github.io/docs/self-hosting): Install MultiBasy on your own Linux server with one script.
+- [Local development](https://multibasy.github.io/docs/local-development): Run the panel on your own computer, with PocketBase projects that answer on .localhost addresses.
+- [Authentication](https://multibasy.github.io/docs/authentication): Three ways in: email + password, Google, and GitHub. The last two are optional and appear on the sign-in screen only when they are configured.
+- [Supabase projects](https://multibasy.github.io/docs/supabase-engine): A Supabase project is its own set of containers, with Postgres, sign-in, a data API and Studio.
+- [PocketBase projects](https://multibasy.github.io/docs/pocketbase-engine): A PocketBase project is one small container with its own data, made in seconds and asleep when nobody uses it.
+- [Project backups, restore and retention](https://multibasy.github.io/docs/backups): Self-hosting means owning the durability story. These are the primitives that make a self-hosted stack safe to put real data in - and that the cloud → self-hosted migration...
+- [Moving an application to this platform, and back](https://multibasy.github.io/docs/move): scripts/move/move.py moves one application's database and files between two Supabase-shaped projects, for example from a hosted project to one here. Run it with --help for the...
+- [Programmatic access: API tokens](https://multibasy.github.io/docs/agent-access): A person uses the panel in a browser. An agent or a script has no browser, so it needs a credential of its own - that is what an API token is. A token acts as the platform,...
+- [Adding an engine](https://multibasy.github.io/docs/adding-an-engine): An engine is one kind of project; the panel talks to every kind through one interface.
+- [Parity with Supabase Cloud - feature list](https://multibasy.github.io/docs/parity-gap): Cloud features as documented at <https://supabase.com/docs> on 2026-12-29, against this deployment.
+- [Contributing](https://multibasy.github.io/docs/contributing): Small, focused changes with a test are welcome.
+- [Security](https://multibasy.github.io/docs/security): Please report a vulnerability privately, not in a public issue.
+
+## For agents
+- [Agent access](https://multibasy.github.io/docs/agent-access): API tokens and programmatic access to the panel.
+- [llms.txt](https://multibasy.github.io/llms.txt): this index.
+- Raw Markdown of each page: https://multibasy.github.io/docs/raw/<slug>.md
+
+## Raw Markdown
+- [Overview](https://multibasy.github.io/docs/raw/overview.md)
+- [Self-hosting](https://multibasy.github.io/docs/raw/self-hosting.md)
+- [Local development](https://multibasy.github.io/docs/raw/local-development.md)
+- [Authentication](https://multibasy.github.io/docs/raw/authentication.md)
+- [Supabase projects](https://multibasy.github.io/docs/raw/supabase-engine.md)
+- [PocketBase projects](https://multibasy.github.io/docs/raw/pocketbase-engine.md)
+- [Project backups, restore and retention](https://multibasy.github.io/docs/raw/backups.md)
+- [Moving an application to this platform, and back](https://multibasy.github.io/docs/raw/move.md)
+- [Programmatic access: API tokens](https://multibasy.github.io/docs/raw/agent-access.md)
+- [Adding an engine](https://multibasy.github.io/docs/raw/adding-an-engine.md)
+- [Parity with Supabase Cloud - feature list](https://multibasy.github.io/docs/raw/parity-gap.md)
+- [Contributing](https://multibasy.github.io/docs/raw/contributing.md)
+- [Security](https://multibasy.github.io/docs/raw/security.md)

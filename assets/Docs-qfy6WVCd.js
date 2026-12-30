@@ -1,0 +1,1 @@
+import{i as e,t}from"./index-BfcjDSf0.js";import{t as n}from"./docs-DVG3N73A.js";var r=t();function i(){return(0,r.jsx)(e,{to:`/docs/${n}`,replace:!0})}export{i as DocsRedirect};
